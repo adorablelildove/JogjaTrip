@@ -1,0 +1,6 @@
+{
+  "name": "JogjaTrip Sheet",
+  "description": "Spreadsheet interaktif dan colorful untuk mencatat cashflow, itinerary wisata Jogja, serta pemesanan hotel dan kendaraan yang siap pakai dan bisa diekspor ke Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
